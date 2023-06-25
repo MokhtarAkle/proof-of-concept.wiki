@@ -9,4 +9,8 @@ Deze error zorgde voor een hele reactie aan errors waardoor de deployement fout 
 
 ![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/58bf7058-3cab-441a-a247-dfc15c806ab0)
 
-Na dit te lezen heb ik mijn start script aangepast met de --experimental-json-modules flag er tussen zodat adaptable dit las. Hiermee waren de problemen opgelost en was de website online.
+Na dit te lezen heb ik mijn start script aangepast met de --experimental-json-modules flag er tussen zodat adaptable dit las. Hiermee dacht ik dat de problemen waren opgelost maar na het laden van mijn site realiseerde ik me dat de mqtt functionaliteit niet werkte. De console gaf me de volgende error:
+
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/30c72d35-00b5-47d6-b3f8-660ea0007ebe)
+
+Na nog een snelle google realiseerde ik me dat ik simpelweg de meegegeven port en adress moest veranderen naar een meer secure protocol namelijk tls. Gelukkig had mijn gebruikte broker ook een encrypted port dus na die beide even snel te veranderen stond de website werkend online.
