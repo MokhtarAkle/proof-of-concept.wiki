@@ -7,6 +7,11 @@ Deze sprint ben ik bezig geweest met het werken aan een product voor het bedrijf
 Na de briefing van de opdrachtgever ben ik aan de slag gegaan met mijn debriefing om de opdracht te verduidelijken en te bevestigen dat de opdrachtgever en ik dezelfde verwachtingen hebben. Deze debriefing heb ik de eerste stand-up aangeleverd bij de opdrachtgever samen met mijn keuze om voor de LED opdracht te gaan. 
   
 Debriefing: 
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/fa76bf00-5984-4d10-8c6e-517527df115c)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/53807c9e-16d8-4925-a5ed-def988d7bb40)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/391cff41-41f5-4708-b3d5-56ecdbd516b0)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/64eee67d-9013-4fde-b28c-76db798cddc6)
+
 [Debriefing-RandomStudio.pdf](https://github.com/MokhtarAkle/proof-of-concept/files/11843407/Debriefing-RandomStudio.pdf)
   
 Terwijl ik aan het wachten was op de feedback van de debriefing ben ik begonnen met informatie vinden over de gebruikte technieken voor mijn opdracht. De opdrachtgever had zelf wat meer informatie meegegeven over de opdracht en wat artikelen die me zouden helpen de interactie op te zetten.
@@ -23,5 +28,14 @@ WLED API:
 https://kno.wled.ge/interfaces/json-api/
   
 Debriefing + feedback:
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/472d94e2-5b54-43c9-96f8-b1c539cfd762)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/968835a6-2021-49cb-8d43-178de1df14c3)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/a391db0b-ca10-47ad-82e6-8b8988095b9d)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/98bbd884-fb00-4c47-b753-47bede9eeebc)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/acc96663-2696-43d9-b67e-238ef19b2402)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/3bdaea8d-298d-4ba3-b6c3-2caefa2a1e99)
+![image](https://github.com/MokhtarAkle/proof-of-concept/assets/45001009/d8258dfb-3133-4d82-95db-7199eeb87a2f)
+
+
 [Debriefing-RandomStudio-with-notes (2).pdf](https://github.com/MokhtarAkle/proof-of-concept/files/11843409/Debriefing-RandomStudio-with-notes.2.pdf)
 
